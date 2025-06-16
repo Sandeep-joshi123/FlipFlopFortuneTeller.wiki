@@ -98,7 +98,6 @@ To design and build a **lottery number generator and winner-checking system** us
 This project was built as part of an **Electronics & Communication Engineering** mini-project to reinforce concepts of digital electronics using practical, real-world systems. It is also designed to demonstrate the capability of building useful digital systems **without any microcontroller**, using only gates, flip-flops, and timing circuits.
 
 ---
-
 ## 🛠️ Troubleshooting 🔧
 
 Even when the circuit design is correct, sometimes the PCB implementation may not produce the desired output. Here are some common issues and tips to check:
@@ -126,3 +125,7 @@ Even when the circuit design is correct, sometimes the PCB implementation may no
 
 - **PCB Design Errors:**  
   If problems persist, re-check PCB traces for shorts, opens, or incorrect routing.
+
+> ⚠️ **Pro Tip:** Patience and focus are essential during troubleshooting. Even with the correct circuit design, persistent and careful checking is the key to resolving issues and achieving a working system.
+
+
