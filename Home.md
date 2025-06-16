@@ -51,7 +51,6 @@ To design and build a **lottery number generator and winner-checking system** us
 - The design was **simulated in Proteus IDE** to verify the counter operation, clock behavior, and comparison logic before hardware implementation.
 - After successful simulation, the circuit was **tested on a breadboard**, and finally **transferred to a custom PCB**.
 
-> 📝 The K-map derivations and design logic are included in the repository as scanned handwritten notes (`docs/kmap-design.pdf`).
 
 ---
 
